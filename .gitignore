@@ -7,6 +7,9 @@ Max Backups/
 # (leading '#' escaped so git doesn't read the filename as a comment)
 \## Kilo T.txt
 
+# Local git worktrees for in-progress branches
+.worktrees/
+
 # OS cruft
 Thumbs.db
 desktop.ini
