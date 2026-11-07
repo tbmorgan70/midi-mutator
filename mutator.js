@@ -1,4 +1,4 @@
-// mutator.js — MIDI Mutator v1 engine
+// mutator.js — MIDI Mutator v1 device: writes variations into clip slots.
 // Runs inside a [v8] object in a Max for Live MIDI Effect (Live 12 / Max 8.6+).
 //
 // What it does:
@@ -7,18 +7,14 @@
 //   3. Generates N mutated copies of the clip into the next empty clip slots
 //      on the same track. Mutations are constrained to the song's scale.
 //
-// Mutation model (per variation, driven by a seeded RNG so results are
-// reproducible when Seed > 0):
-//   - "Amount" % of notes are eligible for mutation; the rest pass through
-//     untouched — this is what keeps the character of the original riff.
-//   - Eligible notes: pitch drifts up/down by 1..Drift scale degrees, with a
-//     small velocity humanize; optionally nudged by a 16th (Timing %).
-//   - Delete % of eligible notes are removed (never below 40% of the original
-//     note count, so a variation can't collapse to nothing).
-//   - Add % new notes are cloned from existing notes and displaced in time
-//     and pitch — additions are derived from the source material, not random.
+// The mutation model lives in engine.js, shared with the v2 Transformation
+// tool (mutator-tool.js). This file is the Live plumbing around it.
 
 autowatch = 1;
+
+// autowatch reloads this file only; after editing engine.js, re-save this
+// file or reload the device to pick the change up.
+var engine = require("engine.js");
 
 var GRID = 0.25; // one 16th note, in beats — grid for nudges and added notes
 
@@ -96,7 +92,6 @@ function mutate() {
   var root = num(song.get("root_note"));
   var scaleName = str(song.get("scale_name"));
   var intervals = SCALES[scaleName] || CHROMATIC;
-  var allowed = allowedPitches(root, intervals);
 
   // --- source notes ---
   var length = num(clip.get("length"));
@@ -127,8 +122,13 @@ function mutate() {
       break;
     }
 
-    var rng = mulberry32(baseSeed + v * 7919);
-    var mutated = mutateNotes(notes, length, allowed, rng);
+    var rng = engine.mulberry32(baseSeed + v * 7919);
+    var mutated = engine.mutateNotes(notes, {
+      rootNote: root, intervals: intervals,
+      start: 0, end: length, grid: GRID,
+      amount: params.amount, drift: params.drift, delprob: params.delprob,
+      addprob: params.addprob, timing: params.timing
+    }, rng).map(withoutNoteId);
 
     slot.call("create_clip", length);
     var newClip = new LiveAPI(slot.unquotedpath + " clip");
@@ -151,92 +151,15 @@ function getkey() {
 }
 
 // ---------------------------------------------------------------------------
-// Mutation engine
-// ---------------------------------------------------------------------------
-function mutateNotes(notes, length, allowed, rng) {
-  var p = params;
-  var out = [];
-
-  // Never delete below 40% of the original notes.
-  var minKeep = Math.max(1, Math.ceil(notes.length * 0.4));
-  var mayDelete = notes.length - minKeep;
-
-  for (var i = 0; i < notes.length; i++) {
-    var n = notes[i];
-    var eligible = rng() * 100 < p.amount;
-
-    if (eligible && mayDelete > 0 && rng() * 100 < p.delprob) {
-      mayDelete--;
-      continue; // note deleted
-    }
-
-    var c = cloneNote(n);
-    if (eligible) {
-      c.pitch = driftPitch(c.pitch, allowed, rng);
-      c.velocity = clamp(Math.round(c.velocity + (rng() - 0.5) * 16), 1, 127);
-      if (rng() * 100 < p.timing) {
-        var t = c.start_time + (rng() < 0.5 ? -GRID : GRID);
-        if (t >= 0 && t < length) c.start_time = t;
-      }
-    }
-    out.push(c);
-  }
-
-  // Additions: clone existing notes, displace in time and pitch.
-  var nAdd = Math.round(notes.length * p.addprob / 100);
-  var slots = Math.max(1, Math.round(length / GRID));
-  for (var a = 0; a < nAdd; a++) {
-    var src = notes[Math.floor(rng() * notes.length)];
-    var c2 = cloneNote(src);
-    c2.start_time = Math.floor(rng() * slots) * GRID;
-    c2.duration = Math.min(src.duration, length - c2.start_time);
-    c2.pitch = driftPitch(src.pitch, allowed, rng);
-    if (c2.duration > 0 && !collides(out, c2)) out.push(c2);
-  }
-
-  return out;
-}
-
-function nearestIndex(sorted, v) {
-  var best = 0, bestDist = Infinity;
-  for (var i = 0; i < sorted.length; i++) {
-    var d = Math.abs(sorted[i] - v);
-    if (d < bestDist) { bestDist = d; best = i; }
-  }
-  return best;
-}
-
-function driftPitch(pitch, allowed, rng) {
-  var idx = nearestIndex(allowed, pitch);
-  var steps = 1 + Math.floor(rng() * params.drift);
-  var dir = rng() < 0.5 ? -1 : 1;
-  return allowed[clamp(idx + dir * steps, 0, allowed.length - 1)];
-}
-
-function cloneNote(n) {
-  return {
-    pitch: n.pitch,
-    start_time: n.start_time,
-    duration: n.duration,
-    velocity: n.velocity,
-    mute: n.mute || 0,
-    probability: (n.probability !== undefined) ? n.probability : 1,
-    velocity_deviation: n.velocity_deviation || 0,
-    release_velocity: n.release_velocity || 64
-  };
-}
-
-function collides(list, note) {
-  for (var i = 0; i < list.length; i++) {
-    if (list[i].pitch === note.pitch &&
-        Math.abs(list[i].start_time - note.start_time) < 0.01) return true;
-  }
-  return false;
-}
-
-// ---------------------------------------------------------------------------
 // Live API helpers
 // ---------------------------------------------------------------------------
+
+// Variations go into brand-new clips, so the source clip's note IDs don't apply.
+function withoutNoteId(n) {
+  delete n.note_id;
+  return n;
+}
+
 function addNotes(clipApi, arr) {
   var payload = { notes: arr };
   try {
@@ -245,14 +168,6 @@ function addNotes(clipApi, arr) {
     // Some Max versions want the dict as a JSON string instead of an object.
     clipApi.call("add_new_notes", JSON.stringify(payload));
   }
-}
-
-function allowedPitches(root, intervals) {
-  var out = [];
-  for (var p = 0; p < 128; p++) {
-    if (intervals.indexOf(((p - root) % 12 + 12) % 12) !== -1) out.push(p);
-  }
-  return out;
 }
 
 // LiveAPI get() may return a scalar or an array depending on property/version.
@@ -270,13 +185,3 @@ function str(x) {
 // Utils
 // ---------------------------------------------------------------------------
 function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
-
-// Small, fast seeded RNG — same seed always gives the same variation.
-function mulberry32(a) {
-  return function () {
-    a |= 0; a = (a + 0x6D2B79F5) | 0;
-    var t = Math.imul(a ^ (a >>> 15), 1 | a);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
