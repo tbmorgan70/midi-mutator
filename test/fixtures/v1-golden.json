@@ -1,0 +1,2137 @@
+{
+  "generatedFrom": "v1.0.0:mutator.js",
+  "cases": {
+    "defaults in D minor": [
+      {
+        "slot": 1,
+        "length": 8,
+        "name": "Acid Bass m4821.1",
+        "notes": [
+          {
+            "pitch": 38,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 123,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 108,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 91,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 118,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 5.75,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 3,
+        "length": 8,
+        "name": "Acid Bass m4821.2",
+        "notes": [
+          {
+            "pitch": 36,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 113,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 36,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 92,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 95,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 99,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 127,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 40,
+            "start_time": 1.75,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 4,
+        "length": 8,
+        "name": "Acid Bass m4821.3",
+        "notes": [
+          {
+            "pitch": 36,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 106,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 107,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 95,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 36,
+            "start_time": 4.25,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 5,
+        "length": 8,
+        "name": "Acid Bass m4821.4",
+        "notes": [
+          {
+            "pitch": 38,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 36,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 93,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 114,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 98,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 103,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 40,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 115,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 88,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 118,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 88,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      }
+    ],
+    "acid mangler in D minor": [
+      {
+        "slot": 1,
+        "length": 8,
+        "name": "Acid Bass m7.1",
+        "notes": [
+          {
+            "pitch": 38,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 116,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 1.25,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 106,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 98,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 112,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 104,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 52,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 93,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 40,
+            "start_time": 1,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 36,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 5.25,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 5,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 3,
+        "length": 8,
+        "name": "Acid Bass m7.2",
+        "notes": [
+          {
+            "pitch": 41,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 3.75,
+            "duration": 0.25,
+            "velocity": 113,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 4.5,
+            "duration": 0.25,
+            "velocity": 89,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 53,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 127,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 40,
+            "start_time": 7.75,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 3.75,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 4,
+        "length": 8,
+        "name": "Acid Bass m7.3",
+        "notes": [
+          {
+            "pitch": 34,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 114,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 36,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 94,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 57,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 119,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 88,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 112,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 55,
+            "start_time": 4.5,
+            "duration": 0.25,
+            "velocity": 92,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 5.75,
+            "duration": 0.25,
+            "velocity": 124,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 5.75,
+            "duration": 0.75,
+            "velocity": 106,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 4.75,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 2.25,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      }
+    ],
+    "subtle in A major pentatonic": [
+      {
+        "slot": 1,
+        "length": 8,
+        "name": "Acid Bass m99999.1",
+        "notes": [
+          {
+            "pitch": 38,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 95,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 35,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 116,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 35,
+            "start_time": 2.25,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 3,
+        "length": 8,
+        "name": "Acid Bass m99999.2",
+        "notes": [
+          {
+            "pitch": 38,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 35,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 84,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 47,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 127,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 40,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 112,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 95,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 35,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      }
+    ],
+    "unknown scale falls back to chromatic": [
+      {
+        "slot": 1,
+        "length": 8,
+        "name": "Acid Bass m123.1",
+        "notes": [
+          {
+            "pitch": 38,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 37,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 95,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 36,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 102,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 95,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 36,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 111,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 47,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 99,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 86,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 6.75,
+            "duration": 0.25,
+            "velocity": 95,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      }
+    ],
+    "more variations than empty slots": [
+      {
+        "slot": 1,
+        "length": 8,
+        "name": "Acid Bass m555.1",
+        "notes": [
+          {
+            "pitch": 36,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 109,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 34,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 53,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 124,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 98,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 40,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 113,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 95,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 107,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 87,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 123,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 34,
+            "start_time": 3.5,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 3,
+        "length": 8,
+        "name": "Acid Bass m555.2",
+        "notes": [
+          {
+            "pitch": 38,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 53,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 117,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 106,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 112,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 34,
+            "start_time": 3.75,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 4,
+        "length": 8,
+        "name": "Acid Bass m555.3",
+        "notes": [
+          {
+            "pitch": 38,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 95,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 124,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 97,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 7.5,
+            "duration": 0.5,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 5,
+        "length": 8,
+        "name": "Acid Bass m555.4",
+        "notes": [
+          {
+            "pitch": 38,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 112,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 36,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 103,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 92,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 40,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 89,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 7.5,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 6,
+        "length": 8,
+        "name": "Acid Bass m555.5",
+        "notes": [
+          {
+            "pitch": 38,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 34,
+            "start_time": 0.5,
+            "duration": 0.25,
+            "velocity": 84,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 110,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 87,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 34,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 102,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 52,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 91,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 100,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 43,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 94,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 36,
+            "start_time": 6.25,
+            "duration": 0.25,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      },
+      {
+        "slot": 7,
+        "length": 8,
+        "name": "Acid Bass m555.6",
+        "notes": [
+          {
+            "pitch": 41,
+            "start_time": 0,
+            "duration": 0.25,
+            "velocity": 115,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 50,
+            "start_time": 0.75,
+            "duration": 0.25,
+            "velocity": 120,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 38,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 94,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 34,
+            "start_time": 2,
+            "duration": 0.25,
+            "velocity": 108,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 2.75,
+            "duration": 0.25,
+            "velocity": 102,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 46,
+            "start_time": 3.5,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 36,
+            "start_time": 4,
+            "duration": 0.25,
+            "velocity": 104,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 4.75,
+            "duration": 0.25,
+            "velocity": 85,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 48,
+            "start_time": 5.5,
+            "duration": 0.25,
+            "velocity": 119,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 6,
+            "duration": 0.75,
+            "velocity": 104,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 45,
+            "start_time": 7,
+            "duration": 0.5,
+            "velocity": 90,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          },
+          {
+            "pitch": 41,
+            "start_time": 1.5,
+            "duration": 0.5,
+            "velocity": 105,
+            "mute": 0,
+            "probability": 1,
+            "velocity_deviation": 0,
+            "release_velocity": 64
+          }
+        ]
+      }
+    ]
+  }
+}
