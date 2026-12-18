@@ -1,0 +1,10 @@
+{
+  "name": "midi-mutator",
+  "private": true,
+  "description": "Max for Live MIDI clip mutation device for Ableton Live 12",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "golden:v1": "node test/fixtures/generate-v1-golden.js"
+  }
+}
